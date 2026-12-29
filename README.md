@@ -9,7 +9,7 @@ I bring more than 14 years of IT support experience to the intersection of techn
 | Project | Focus | Status |
 | --- | --- | --- |
 | **The Sidereal Rose Studio** | AI-assisted filmmaking, visual storytelling and a digital portfolio of original creative work. | Active |
-| **[Sidereal Rose Studio website](https://thesiderealrose.pages.dev/)** | Responsive web portfolio, accessible design, content organization and version-controlled development. | Live · ongoing development |
+| **[Sidereal Rose Studio website](https://thesiderealrose.com/)** | Responsive web portfolio, accessible design, content organization and version-controlled development. | Live · ongoing development |
 | **Collegium Arcana** | Mobile learning prototype exploring private document libraries, source-grounded AI lessons, immersive environments and personal study notebooks. | Early prototype |
 | **Human–AI Workflows** | Reusable methods for research, learning, automation, creative production, human review and quality assurance. | Ongoing |
 
@@ -32,4 +32,4 @@ Project source repositories remain private while development continues; the Stud
 
 Studio correspondence: [thesiderealrose@gmail.com](mailto:thesiderealrose@gmail.com)
 
-[Studio website](https://thesiderealrose.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/fabricio-oliveira-sousa/) · [The Sidereal Rose Studio on YouTube](https://www.youtube.com/@TheSiderealRose) · [Facebook](https://www.facebook.com/TheSiderealRose)
+[Studio website](https://thesiderealrose.com/) · [LinkedIn](https://www.linkedin.com/in/fabricio-oliveira-sousa/) · [The Sidereal Rose Studio on YouTube](https://www.youtube.com/@TheSiderealRose) · [Facebook](https://www.facebook.com/TheSiderealRose)
