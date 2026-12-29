@@ -30,4 +30,6 @@ Project repositories are currently private while development continues. This pro
 
 ## Connect
 
+Studio correspondence: [thesiderealrose@gmail.com](mailto:thesiderealrose@gmail.com)
+
 [LinkedIn](https://www.linkedin.com/in/fabricio-oliveira-sousa/) · [The Sidereal Rose Studio on YouTube](https://www.youtube.com/@TheSiderealRose) · [Facebook](https://www.facebook.com/TheSiderealRose)
