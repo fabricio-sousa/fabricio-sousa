@@ -22,6 +22,10 @@ I bring more than 14 years of IT support experience to the intersection of techn
 
 I approach AI as a collaborator: I define the purpose, direct the work, review the results and iterate. I value privacy, accuracy, thoughtful design and continuous learning.
 
+## Creative authorship and AI disclosure
+
+My creative work begins with my own vision, writing, and creative direction, and I review the finished result. I write original pieces; when I adapt existing spiritual or meditation texts, I credit the original sources and authors. AI assists me with research, comparisons, exploring themes, and editorial craft. The audio, visuals, captions, and descriptions in my creative productions are AI-generated under my direction and review.
+
 Project repositories are currently private while development continues. This profile documents the work at a high level; it does not expose source code, private research material or credentials.
 
 ## Connect
